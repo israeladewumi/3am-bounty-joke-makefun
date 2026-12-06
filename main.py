@@ -25,6 +25,7 @@ def sanity(joke: str) -> None:
     assert joke.isascii(), "joke must be ASCII"
     assert "$2" in joke and "$14" in joke, "the money gag must stay"
     assert joke.count(".") == 1, "one clean landing only"
+    assert joke.startswith("At 3am"), "the hour is the setup"
 
 
 def main() -> None:
