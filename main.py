@@ -1,7 +1,7 @@
 """3am bounty joke: an agent, a tiny prize, and expensive enthusiasm.
 
 The joke is built from a setup and a turn held as constants, so the
-timing of the turn is easy to see at a glance.
+money gap between prize and tokens is impossible to miss.
 """
 
 from pathlib import Path
